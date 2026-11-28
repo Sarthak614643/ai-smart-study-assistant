@@ -1,16 +1,96 @@
-# React + Vite
+# AI-Powered Smart Study & Productivity Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered web application designed to help students organize their study activities, manage notes, and enhance their learning experience.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User registration and login
+- AI-powered study assistance
+- Notes management
+- Quiz functionality
+- Student dashboard
+- Organized study workflow
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend:** React.js, JavaScript, Vite
 
-## Expanding the ESLint configuration
+**Backend:** Node.js, Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Database:** MongoDB
+
+**AI Integration:** OpenRouter API
+
+## Project Structure
+
+```text
+ai-smart-study-assistant/
+├── backend/
+│   ├── models/
+│   ├── server.js
+│   ├── package.json
+│   └── .env
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+├── package.json
+├── README.md
+└── .gitignore
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sarthak614643/ai-smart-study-assistant.git
+cd ai-smart-study-assistant
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the `backend` directory and configure the required MongoDB connection URI and AI API key.
+
+Do not upload the `.env` file or expose credentials.
+
+### 5. Run the backend
+
+From the backend directory:
+
+```bash
+node server.js
+```
+
+### 6. Run the frontend
+
+Open another terminal in the project root directory and run:
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## Security
+
+API keys, database credentials, and environment variables are excluded from the repository.
+
+## Author
+
+Sarthak Goyal
